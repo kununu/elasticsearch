@@ -21,7 +21,7 @@
     "psr/log": "^1.0 || ^2.0 || ^3.0"
   },
   "require-dev": {
-    "kununu/code-tools": "^5.2",
+    "kununu/code-tools": "^5.2 || ^6.0",
     "phpunit/phpunit": "^13.4",
     "shipmonk/composer-dependency-analyser": "^1.8"
   },
