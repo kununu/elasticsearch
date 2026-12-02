@@ -13,6 +13,8 @@ This project adheres to [Semantic Versioning](http://semver.org/).
 
 ### Improvements
 
+* Drop the unused `ext-ctype`, `ext-iconv` and `ext-mbstring` requirements
+
 ### Deprecated
 
 ## [13.0.0](https://github.com/kununu/elasticsearch/compare/v12.0.0...v13.0.0)
